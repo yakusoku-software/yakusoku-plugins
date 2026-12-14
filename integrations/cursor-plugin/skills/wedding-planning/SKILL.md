@@ -1,6 +1,6 @@
 ---
 name: wedding-planning
-description: Plan a wedding in Yakusoku with its MCP tools. Use when the person asks about their wedding's guests, RSVPs, seating, menu, songs, budget, tasks, calendar, vendors, photos, vision boards, documents, gift registry or messages, or about their Yakusoku vendor business.
+description: Plan a wedding in Yakusoku with its MCP tools. Use when the person asks about their wedding's guests, RSVPs, seating, menu, songs, budget, tasks, calendar, vendors, Photo book (photos), vision boards, documents, gift registry or messages, or about their Yakusoku vendor business.
 ---
 
 # Wedding planning with Yakusoku
@@ -23,7 +23,7 @@ Imports and sends are two steps. Show the person the preview, including flagged 
 - Guest lists from a spreadsheet: `list_guests` (view `import_schema`) to map the columns, `preview_guest_changes` (kind `import`), then `import_guests`.
 - Tasks: `preview_task_import`, then `import_tasks`.
 - Expenses: `preview_expense_import`, then `import_expenses`.
-- RSVP invitations and code reminders: `preview_guest_changes` (kind `invitations` or `code_reminders`), then `send_guest_invitations`.
+- RSVP invitations, code reminders and RSVP reminders: `preview_guest_changes` (kind `invitations`, `code_reminders` or `rsvp_reminders`), then `send_guest_invitations`.
 
 ## Ask before anything that contacts people or deletes
 
