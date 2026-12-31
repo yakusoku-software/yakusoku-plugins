@@ -27,7 +27,7 @@ Imports and sends are two steps. Show the person the preview, including flagged 
 
 ## Ask before anything that contacts people or deletes
 
-`send_message`, `send_guest_invitations`, `manage_members` invites and vendor `send_questionnaire` email or message real people: confirm the wording and the recipients first. Every `delete_*` tool removes records for good: name what will be deleted and wait for a yes.
+`send_message`, `send_guest_invitations`, `answer_vendor_questionnaire`, `manage_members` invites and vendor `send_questionnaire` email or message real people: confirm the wording and the recipients first. Every `delete_*` tool removes records for good: name what will be deleted and wait for a yes.
 
 ## Money
 

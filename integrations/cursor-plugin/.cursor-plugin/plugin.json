@@ -1,7 +1,7 @@
 {
   "name": "yakusoku",
-  "version": "1.2.8",
-  "description": "Plan a wedding in Yakusoku: guests and RSVPs, seating, menu, budget, tasks, calendar, vendors, photos, the gift registry and messages. Vendors manage their listings, bookings, invoices and questionnaires.",
+  "version": "1.2.9",
+  "description": "Plan a wedding in Yakusoku: guests and RSVPs, seating, menu, budget, tasks, calendar, vendors, photos, the gift registry and messages. Vendors manage their listings, bookings, invoices and questionnaires. It can also email guests and vendors, publish pages, delete records and change who has access to a wedding, and never takes a payment.",
   "author": {
     "name": "Yakusoku Software",
     "url": "https://yakusoku.com.au"
